@@ -96,11 +96,11 @@ svg {
 
 .topbar {
     height: 82px;
-    position: absolute;
+    position: sticky;
     inset: 0 0 auto;
-    z-index: 30;
-    background: linear-gradient(180deg, rgba(3, 6, 8, .9), rgba(3, 6, 8, .45));
-    border-bottom: 1px solid #ffffff20;
+    z-index: 999;
+    background: linear-gradient(180deg, rgba(3, 6, 8, 0.329), rgba(3, 6, 8, 0));
+    border-bottom: 1px solid #00000079;
     backdrop-filter: blur(12px)
 }
 
